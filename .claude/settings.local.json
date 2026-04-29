@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(pkill -f \"python app.py\")",
+      "Bash(python app.py)",
+      "Bash(pkill -f \"python.*app.py\")",
+      "Bash(taskkill /F /FI \"WINDOWTITLE eq *app.py*\")",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /F /PID 33936 /PID 10232)",
+      "Bash(taskkill //F //PID 33936)",
+      "Bash(taskkill //F //PID 10232)",
+      "Bash(wmic process:*)",
+      "Bash(awk '{print $5}')",
+      "Bash(powershell:*)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
